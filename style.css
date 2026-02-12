@@ -1,0 +1,77 @@
+*{
+margin: 0;
+padding: 50;
+box-sizing: border-box;
+font-family: 'Times New Roman', Times, serif;
+
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(196, 196, 237);
+    padding: 25px;
+}
+.container form{
+    width: 700px;
+    padding: 40px;
+    background: rgb(223, 255, 244);
+    border-radius: 50px;
+}
+
+form .row{
+
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.row .column{
+    flex: 1 1 250px;
+}
+.column .title{
+    font-size: 25px;
+    color: black;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+.column .input-box{
+    width: 100%;
+    padding: 4px 5px;
+    border: purple;
+    border-radius: 40px;
+    font-size: 19px;
+}
+.input-box spam{
+    display: block;
+    margin-bottom: 10px;
+}
+.column .flex{
+    display: flex;
+    gap: 15px;
+}
+.flex .input-box{
+    margin-top: 5px;
+}
+.input-box img{
+    height: 34px;
+    margin-top: 5px;
+    filter: drop-shadow(0 0 1px black);
+}
+form .btn{
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(112, 112, 112);
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    font-size: 16px;
+    color: white;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: .5s;
+}
+form .btn:hover{
+    background: black;
+    
+}
